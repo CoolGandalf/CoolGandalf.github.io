@@ -1,3 +1,3 @@
 # lgl.gg
 
-Personal landing page. Static HTML + Tailwind CSS, deployed via GitHub Pages.
+Personal landing page. Static HTML and CSS, deployed via GitHub Pages from the root of `main`.
